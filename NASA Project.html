@@ -1,0 +1,155 @@
+<html>
+    <head>
+        <title>NASA - National Aeronautics and Space Administration</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 0;
+                background-color: #000;
+                color: #fff;
+            }
+            header {
+                background-color: #1a1a1a;
+                padding: 20px;
+                text-align: center;
+            }
+            .logo {
+                font-size: 2em;
+                font-weight: bold;
+                color: #fff;
+            }
+            nav {
+                background-color: #333;
+                padding: 10px;
+                text-align: center;
+            }
+            nav a {
+                color: #fff;
+                margin: 0 15px;
+                text-decoration: none;
+            }
+            nav a:hover {
+                color: #4CAF50;
+            }
+            .hero {
+                background-image: url('https://www.nasa.gov/sites/default/files/thumbnails/image/iss064e010548.jpg');
+                background-size: cover;
+                background-position: center;
+                height: 400px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+            }
+            .hero h1 {
+                font-size: 3em;
+                margin: 0;
+                text-shadow: 2px 2px 4px #000;
+            }
+            .content {
+                padding: 20px;
+                max-width: 1200px;
+                margin: 0 auto;
+            }
+            .section {
+                margin-bottom: 40px;
+            }
+            .section h2 {
+                color: #4CAF50;
+                border-bottom: 2px solid #4CAF50;
+                padding-bottom: 10px;
+            }
+            .mission-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                gap: 20px;
+            }
+            .mission-card {
+                background-color: #1a1a1a;
+                padding: 20px;
+                border-radius: 8px;
+            }
+            .mission-card img {
+                width: 100%;
+                height: 200px;
+                object-fit: cover;
+                border-radius: 4px;
+            }
+            footer {
+                background-color: #1a1a1a;
+                padding: 20px;
+                text-align: center;
+                color: #ccc;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <div class="logo">NASA</div>
+            <p>National Aeronautics and Space Administration</p>
+        </header>
+
+        <nav>
+            <a href="#missions">Missions</a>
+            <a href="#news">News</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="hero">
+            <h1>Exploring the Universe</h1>
+        </div>
+
+        <div class="content">
+            <section id="missions" class="section">
+                <h2>Current Missions</h2>
+                <div class="mission-grid">
+                    <div class="mission-card">
+                        <img src="https://www.nasa.gov/sites/default/files/thumbnails/image/hubble_friday_04232024.jpg" alt="Hubble Space Telescope">
+                        <h3>Hubble Space Telescope</h3>
+                        <p>The Hubble Space Telescope has been providing stunning images of the universe for over 30 years.</p>
+                    </div>
+                    <div class="mission-card">
+                        <img src="https://www.nasa.gov/sites/default/files/thumbnails/image/jwst_firstdeepfield.png" alt="James Webb Space Telescope">
+                        <h3>James Webb Space Telescope</h3>
+                        <p>The James Webb Space Telescope is revolutionizing our understanding of the early universe.</p>
+                    </div>
+                    <div class="mission-card">
+                        <img src="https://www.nasa.gov/sites/default/files/thumbnails/image/perseverance_rover.jpg" alt="Perseverance Rover">
+                        <h3>Perseverance Rover</h3>
+                        <p>Exploring Mars to search for signs of ancient life and collect samples for future return to Earth.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="news" class="section">
+                <h2>Latest News</h2>
+                <article>
+                    <h3>NASA's Artemis Program</h3>
+                    <p>NASA is working to return humans to the Moon and establish a sustainable presence there as a stepping stone to Mars.</p>
+                </article>
+                <article>
+                    <h3>Climate Research</h3>
+                    <p>NASA satellites provide crucial data for understanding Earth's climate and environmental changes.</p>
+                </article>
+            </section>
+
+            <section id="about" class="section">
+                <h2>About NASA</h2>
+                <p>NASA was founded in 1958 and has been at the forefront of space exploration, scientific discovery, and technological innovation for over 60 years.</p>
+            </section>
+        </div>
+
+        <footer>
+            <p>&copy; 2024 NASA. All rights reserved.</p>
+            <p>For more information, visit <a href="https://www.nasa.gov" target="_blank">nasa.gov</a></p>
+        </footer>
+    </body>
+</html>
+
+
+
+
